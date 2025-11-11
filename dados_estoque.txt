@@ -1,0 +1,129 @@
+Data da Transacao;ID Produto;Descricao do Produto;Categoria;Tipo de Movimento;Quantidade;Valor Unitario (R$);Valor Total (R$)
+15/03/2025;P003;Camiseta Casual Premium;Vestuário;Saída;80;125.50;10040.00
+01/10/2024;P009;Vaso Decorativo Cerâmica;Casa & Decoração;Entrada;200;25.00;5000.00
+05/11/2025;P005;Fone de Ouvido Wireless Pro;Eletrônicos;Saída;5;580.00;2900.00
+20/07/2025;P001;Relógio Smartwatch Série X;Acessórios;Saída;45;450.90;20290.50
+10/02/2025;P007;Kit Panelas Antiaderentes;Casa & Decoração;Entrada;100;150.00;15000.00
+22/04/2025;P010;Mouse Gamer Óptico;Eletrônicos;Saída;15;320.50;4807.50
+03/01/2025;P002;Teclado Mecânico RGB;Eletrônicos;Saída;25;350.00;8750.00
+11/05/2025;P006;Calça Jeans Slim Fit;Vestuário;Entrada;150;90.00;13500.00
+28/11/2024;P004;Mochila Executiva Couro;Acessórios;Saída;120;150.00;18000.00
+09/08/2025;P008;Cadeira Ergonômica Escritório;Casa & Decoração;Saída;70;180.00;12600.00
+17/09/2025;P003;Camiseta Casual Premium;Vestuário;Entrada;90;110.00;9900.00
+05/12/2025;P001;Relógio Smartwatch Série X;Acessórios;Saída;10;450.90;4509.00
+25/12/2024;P005;Fone de Ouvido Wireless Pro;Eletrônicos;Entrada;50;450.00;22500.00
+14/06/2025;P010;Mouse Gamer Óptico;Eletrônicos;Saída;35;310.00;10850.00
+02/11/2025;P002;Teclado Mecânico RGB;Eletrônicos;Saída;50;340.00;17000.00
+21/04/2025;P004;Mochila Executiva Couro;Acessórios;Entrada;60;140.00;8400.00
+07/07/2025;P007;Kit Panelas Antiaderentes;Casa & Decoração;Saída;20;170.00;3400.00
+19/01/2025;P008;Cadeira Ergonômica Escritório;Casa & Decoração;Entrada;110;150.00;16500.00
+13/10/2025;P003;Camiseta Casual Premium;Vestuário;Saída;15;120.00;1800.00
+29/03/2025;P006;Calça Jeans Slim Fit;Vestuário;Saída;40;85.00;3400.00
+11/12/2024;P001;Relógio Smartwatch Série X;Acessórios;Entrada;30;400.00;12000.00
+04/05/2025;P009;Vaso Decorativo Cerâmica;Casa & Decoração;Saída;90;35.00;3150.00
+16/08/2025;P005;Fone de Ouvido Wireless Pro;Eletrônicos;Saída;20;550.00;11000.00
+23/02/2025;P004;Mochila Executiva Couro;Acessórios;Saída;5;160.00;800.00
+30/09/2025;P007;Kit Panelas Antiaderentes;Casa & Decoração;Entrada;130;160.00;20800.00
+08/06/2025;P010;Mouse Gamer Óptico;Eletrônicos;Entrada;75;300.00;22500.00
+27/01/2025;P003;Camiseta Casual Premium;Vestuário;Entrada;180;100.00;18000.00
+12/03/2025;P008;Cadeira Ergonômica Escritório;Casa & Decoração;Saída;15;175.00;2625.00
+26/10/2024;P002;Teclado Mecânico RGB;Eletrônicos;Entrada;40;330.00;13200.00
+18/07/2025;P006;Calça Jeans Slim Fit;Vestuário;Saída;50;90.00;4500.00
+06/12/2024;P005;Fone de Ouvido Wireless Pro;Eletrônicos;Saída;10;500.00;5000.00
+04/02/2025;P001;Relógio Smartwatch Série X;Acessórios;Saída;25;420.00;10500.00
+14/11/2025;P009;Vaso Decorativo Cerâmica;Casa & Decoração;Saída;30;40.00;1200.00
+24/05/2025;P004;Mochila Executiva Couro;Acessórios;Saída;80;155.00;12400.00
+10/09/2025;P007;Kit Panelas Antiaderentes;Casa & Decoração;Entrada;60;180.00;10800.00
+16/01/2025;P010;Mouse Gamer Óptico;Eletrônicos;Saída;5;330.00;1650.00
+21/08/2025;P003;Camiseta Casual Premium;Vestuário;Entrada;10;120.00;1200.00
+29/10/2025;P002;Teclado Mecânico RGB;Eletrônicos;Saída;10;320.00;3200.00
+07/04/2025;P008;Cadeira Ergonômica Escritório;Casa & Decoração;Entrada;20;165.00;3300.00
+19/06/2025;P006;Calça Jeans Slim Fit;Vestuário;Entrada;100;95.00;9500.00
+13/12/2025;P005;Fone de Ouvido Wireless Pro;Eletrônicos;Saída;30;570.00;17100.00
+02/03/2025;P001;Relógio Smartwatch Série X;Acessórios;Saída;15;430.00;6450.00
+05/10/2024;P009;Vaso Decorativo Cerâmica;Casa & Decoração;Saída;140;30.00;4200.00
+23/11/2024;P004;Mochila Executiva Couro;Acessórios;Entrada;50;150.00;7500.00
+15/07/2025;P007;Kit Panelas Antiaderentes;Casa & Decoração;Saída;10;175.00;1750.00
+26/02/2025;P010;Mouse Gamer Óptico;Eletrônicos;Entrada;50;300.00;15000.00
+14/09/2025;P003;Camiseta Casual Premium;Vestuário;Saída;100;115.00;11500.00
+11/01/2025;P002;Teclado Mecânico RGB;Eletrônicos;Saída;5;350.00;1750.00
+09/04/2025;P008;Cadeira Ergonômica Escritório;Casa & Decoração;Saída;45;160.00;7200.00
+20/06/2025;P006;Calça Jeans Slim Fit;Vestuário;Saída;10;80.00;800.00
+08/12/2024;P005;Fone de Ouvido Wireless Pro;Eletrônicos;Entrada;25;480.00;12000.00
+27/03/2025;P001;Relógio Smartwatch Série X;Acessórios;Entrada;80;410.00;32800.00
+17/10/2025;P009;Vaso Decorativo Cerâmica;Casa & Decoração;Saída;50;45.00;2250.00
+06/11/2024;P004;Mochila Executiva Couro;Acessórios;Saída;95;145.00;13775.00
+24/07/2025;P007;Kit Panelas Antiaderentes;Casa & Decoração;Entrada;200;190.00;38000.00
+28/02/2025;P010;Mouse Gamer Óptico;Eletrônicos;Saída;20;325.00;6500.00
+12/09/2025;P003;Camiseta Casual Premium;Vestuário;Entrada;40;105.00;4200.00
+30/01/2025;P002;Teclado Mecânico RGB;Eletrônicos;Entrada;60;340.00;20400.00
+25/04/2025;P008;Cadeira Ergonômica Escritório;Casa & Decoração;Saída;5;185.00;925.00
+03/06/2025;P006;Calça Jeans Slim Fit;Vestuário;Saída;100;85.00;8500.00
+15/12/2024;P005;Fone de Ouvido Wireless Pro;Eletrônicos;Saída;10;510.00;5100.00
+07/03/2025;P001;Relógio Smartwatch Série X;Acessórios;Saída;75;440.00;33000.00
+19/10/2025;P009;Vaso Decorativo Cerâmica;Casa & Decoração;Entrada;150;40.00;6000.00
+01/11/2024;P004;Mochila Executiva Couro;Acessórios;Saída;10;140.00;1400.00
+20/07/2025;P007;Kit Panelas Antiaderentes;Casa & Decoração;Saída;40;160.00;6400.00
+21/02/2025;P010;Mouse Gamer Óptico;Eletrônicos;Saída;30;315.00;9450.00
+13/09/2025;P003;Camiseta Casual Premium;Vestuário;Saída;50;110.00;5500.00
+17/01/2025;P002;Teclado Mecânico RGB;Eletrônicos;Saída;15;330.00;4950.00
+28/04/2025;P008;Cadeira Ergonômica Escritório;Casa & Decoração;Entrada;35;170.00;5950.00
+22/06/2025;P006;Calça Jeans Slim Fit;Vestuário;Entrada;200;95.00;19000.00
+16/12/2025;P005;Fone de Ouvido Wireless Pro;Eletrônicos;Entrada;40;490.00;19600.00
+09/03/2025;P001;Relógio Smartwatch Série X;Acessórios;Entrada;50;400.00;20000.00
+24/10/2025;P009;Vaso Decorativo Cerâmica;Casa & Decoração;Saída;10;35.00;350.00
+05/11/2024;P004;Mochila Executiva Couro;Acessórios;Entrada;15;160.00;2400.00
+10/08/2025;P007;Kit Panelas Antiaderentes;Casa & Decoração;Saída;25;180.00;4500.00
+25/02/2025;P010;Mouse Gamer Óptico;Eletrônicos;Entrada;10;305.00;3050.00
+01/09/2025;P003;Camiseta Casual Premium;Vestuário;Saída;60;120.00;7200.00
+18/01/2025;P002;Teclado Mecânico RGB;Eletrônicos;Entrada;20;320.00;6400.00
+11/04/2025;P008;Cadeira Ergonômica Escritório;Casa & Decoração;Saída;10;180.00;1800.00
+29/06/2025;P006;Calça Jeans Slim Fit;Vestuário;Saída;30;90.00;2700.00
+01/12/2024;P005;Fone de Ouvido Wireless Pro;Eletrônicos;Saída;5;550.00;2750.00
+20/03/2025;P001;Relógio Smartwatch Série X;Acessórios;Saída;20;450.00;9000.00
+08/10/2025;P009;Vaso Decorativo Cerâmica;Casa & Decoração;Entrada;80;45.00;3600.00
+12/11/2024;P004;Mochila Executiva Couro;Acessórios;Saída;5;150.00;750.00
+29/07/2025;P007;Kit Panelas Antiaderentes;Casa & Decoração;Entrada;10;170.00;1700.00
+23/02/2025;P010;Mouse Gamer Óptico;Eletrônicos;Saída;15;300.00;4500.00
+04/09/2025;P003;Camiseta Casual Premium;Vestuário;Entrada;70;115.00;8050.00
+14/01/2025;P002;Teclado Mecânico RGB;Eletrônicos;Saída;35;335.00;11725.00
+01/04/2025;P008;Cadeira Ergonômica Escritório;Casa & Decoração;Saída;20;175.00;3500.00
+05/07/2025;P006;Calça Jeans Slim Fit;Vestuário;Saída;5;95.00;475.00
+19/12/2025;P005;Fone de Ouvido Wireless Pro;Eletrônicos;Saída;15;500.00;7500.00
+10/03/2025;P001;Relógio Smartwatch Série X;Acessórios;Entrada;100;420.00;42000.00
+27/10/2025;P009;Vaso Decorativo Cerâmica;Casa & Decoração;Saída;25;40.00;1000.00
+08/11/2024;P004;Mochila Executiva Couro;Acessórios;Entrada;60;155.00;9300.00
+16/08/2025;P007;Kit Panelas Antiaderentes;Casa & Decoração;Saída;50;185.00;9250.00
+26/02/2025;P010;Mouse Gamer Óptico;Eletrônicos;Entrada;40;320.00;12800.00
+06/09/2025;P003;Camiseta Casual Premium;Vestuário;Saída;10;125.00;1250.00
+02/01/2025;P002;Teclado Mecânico RGB;Eletrônicos;Entrada;50;340.00;17000.00
+07/04/2025;P008;Cadeira Ergonômica Escritório;Casa & Decoração;Entrada;15;160.00;2400.00
+24/06/2025;P006;Calça Jeans Slim Fit;Vestuário;Saída;25;85.00;2125.00
+21/12/2024;P005;Fone de Ouvido Wireless Pro;Eletrônicos;Saída;20;580.00;11600.00
+22/03/2025;P001;Relógio Smartwatch Série X;Acessórios;Saída;10;410.00;4100.00
+13/10/2025;P009;Vaso Decorativo Cerâmica;Casa & Decoração;Entrada;50;35.00;1750.00
+17/11/2024;P004;Mochila Executiva Couro;Acessórios;Saída;150;160.00;24000.00
+03/08/2025;P007;Kit Panelas Antiaderentes;Casa & Decoração;Entrada;70;175.00;12250.00
+14/02/2025;P010;Mouse Gamer Óptico;Eletrônicos;Entrada;120;305.00;36600.00
+09/09/2025;P003;Camiseta Casual Premium;Vestuário;Saída;30;110.00;3300.00
+23/01/2025;P002;Teclado Mecânico RGB;Eletrônicos;Saída;5;350.00;1750.00
+04/04/2025;P008;Cadeira Ergonômica Escritório;Casa & Decoração;Saída;10;170.00;1700.00
+09/07/2025;P006;Calça Jeans Slim Fit;Vestuário;Entrada;50;90.00;4500.00
+18/12/2025;P005;Fone de Ouvido Wireless Pro;Eletrônicos;Saída;25;480.00;12000.00
+28/03/2025;P001;Relógio Smartwatch Série X;Acessórios;Saída;40;420.00;16800.00
+01/10/2025;P009;Vaso Decorativo Cerâmica;Casa & Decoração;Saída;70;45.00;3150.00
+20/11/2024;P004;Mochila Executiva Couro;Acessórios;Entrada;100;140.00;14000.00
+25/08/2025;P007;Kit Panelas Antiaderentes;Casa & Decoração;Saída;15;190.00;2850.00
+27/02/2025;P010;Mouse Gamer Óptico;Eletrônicos;Saída;5;300.00;1500.00
+16/09/2025;P003;Camiseta Casual Premium;Vestuário;Entrada;10;120.00;1200.00
+06/01/2025;P002;Teclado Mecânico RGB;Eletrônicos;Entrada;30;330.00;9900.00
+13/04/2025;P008;Cadeira Ergonômica Escritório;Casa & Decoração;Saída;50;185.00;9250.00
+20/06/2025;P006;Calça Jeans Slim Fit;Vestuário;Saída;15;95.00;1425.00
+24/12/2024;P005;Fone de Ouvido Wireless Pro;Eletrônicos;Entrada;10;450.00;4500.00
+14/03/2025;P001;Relógio Smartwatch Série X;Acessórios;Entrada;60;450.00;27000.00
+02/11/2025;P009;Vaso Decorativo Cerâmica;Entrada;10;35.00;350.00
+10/11/2024;P004;Mochila Executiva Couro;Acessórios;Saída;25;155.00;3875.00
+07/08/2025;P007;Kit Panelas Antiaderentes;Casa & Decoração;Saída;35;170.00;5950.00
+19/02/2025;P010;Mouse Gamer Óptico;Eletrônicos;Saída;25;320.00;8000.00
+03/09/2025;P003;Camiseta Casual Premium;Vestuário;Entrada;120;105.00;12600.00
+
